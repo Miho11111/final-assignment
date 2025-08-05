@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>メニュー - 油脂ラーメン -本格油ラーメン専門店-</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header class="header">
+            <div class="container">
+                <a href="index.html" class="logo">
+                    <div class="logo-mark">
+                        <img src="img/a12a70028674eb57f6a4a927cd654b11.png" alt="ラーメン屋のロゴ">
+                    </div>
+                    <div class="logo-text">油脂ラーメン</div>
+                </a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html#about">当店について</a></li>
+                        <li><a href="menu.html">メニュー</a></li>
+                        <li><a href="index.html#shop">アクセス</a></li>
+                        <li><a href="contact.html">お問い合わせ</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <section class="page-hero">
+            <div class="container">
+                <h1>お品書き</h1>
+                <p>油をふんだんに使用した至極の一杯をご用意</p>
+            </div>
+        </section>
+
+        <main>
+            <section class="menu-page-section">
+                <div class="container">
+                    
+
+                    <div id="menu-full-container" class="menu-full-grid">
+                        <!-- JavaScriptで動的生成 -->
+                    </div>
+
+                    <div class="menu-info">
+                        <h2>メニューについて</h2>
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <h3>🍜 ラーメン各種</h3>
+                                <p>当店自慢の油脂ラーメンシリーズ。3種類の厳選された油を使用し、独特の風味を作り出しています。</p>
+                            </div>
+                            <div class="info-item">
+                                <h3>🍚 ご飯もの</h3>
+                                <p>ラーメンとの相性抜群の油たっぷりチャーハンやご飯ものをご用意しています。</p>
+                            </div>
+                            <div class="info-item">
+                                <h3>⭐ 特別メニュー</h3>
+                                <p>挑戦者求む！当店の限界に挑戦した特別なメニューです。時間制限や特別なルールがあります。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="allergen-info">
+                        <h2>アレルギー情報</h2>
+                        <p>アレルギーをお持ちの方は、ご注文前にスタッフまでお声がけください。</p>
+                        <div class="allergen-list">
+                            <span class="allergen-tag">小麦</span>
+                            <span class="allergen-tag">卵</span>
+                            <span class="allergen-tag">乳製品</span>
+                            <span class="allergen-tag">大豆</span>
+                            <span class="allergen-tag">豚肉</span>
+                            <span class="allergen-tag">鶏肉</span>
+                            <span class="allergen-tag">牛肉</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="container">
+                <a href="index.html" class="logo">
+                    <div class="logo-mark">
+                        <img src="img/a12a70028674eb57f6a4a927cd654b11.png" alt="ラーメン屋のロゴ">
+                    </div>
+                    <div class="logo-text">油脂ラーメン</div>
+                </a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html#about">当店について</a></li>
+                        <li><a href="menu.html">メニュー</a></li>
+                        <li><a href="index.html#shop">アクセス</a></li>
+                        <li><a href="contact.html">お問い合わせ</a></li>
+                    </ul>
+                </nav>
+                <p class="copyright">&copy; 2025 油脂ラーメン</p>
+            </div>
+        </footer>
+
+        <script>
+            // 拡張されたメニューデータ
+            const fullMenuItems = [
+                {
+                    id: 1,
+                    name: "激辛油ラーメン",
+                    description: "辛さと熱さがマッチする。当店1番辛いラーメン",
+                    price: 1500,
+                    category: "ramen",
+                    spicyLevel: 5,
+                    allergens: ["小麦", "卵", "大豆", "豚肉"]
+                },
+                {
+                    id: 2,
+                    name: "油ラーメン",
+                    description: "創業当初から愛されている一杯「油ラーメン」",
+                    price: 1200,
+                    category: "ramen",
+                    spicyLevel: 1,
+                    allergens: ["小麦", "卵", "大豆", "豚肉"]
+                },
+                {
+                    id: 3,
+                    name: "炙り油ラーメン",
+                    description: "油の風味が感じられる１杯",
+                    price: 1700,
+                    category: "ramen",
+                    spicyLevel: 2,
+                    allergens: ["小麦", "卵", "大豆", "豚肉"]
+                },
+                {
+                    id: 4,
+                    name: "普通のラーメン",
+                    description: "お手頃価格！人気商品",
+                    price: 300,
+                    category: "ramen",
+                    spicyLevel: 0,
+                    allergens: ["小麦", "卵", "大豆"]
+                },
+                {
+                    id: 5,
+                    name: "牛脂ラーメン",
+                    description: "特に牛脂をふんだんに使った１杯",
+                    price: 4000,
+                    category: "special",
+                    spicyLevel: 3,
+                    allergens: ["小麦", "卵", "大豆", "牛肉"]
+                },
+                {
+                    id: 6,
+                    name: "塩油ラーメン",
+                    description: "塩と油がベストマッチ！",
+                    price: 1100,
+                    category: "ramen",
+                    spicyLevel: 1,
+                    allergens: ["小麦", "卵", "大豆", "豚肉"]
+                },
+                {
+                    id: 7,
+                    name: "醤油油ラーメン",
+                    description: "醤油が油とベストマッチ！",
+                    price: 1300,
+                    category: "ramen",
+                    spicyLevel: 1,
+                    allergens: ["小麦", "卵", "大豆", "豚肉"]
+                },
+                {
+                    id: 8,
+                    name: "油チャーハン",
+                    description: "油たっぷりで炒めたチャーハン！うまうま",
+                    price: 800,
+                    category: "rice",
+                    spicyLevel: 1,
+                    allergens: ["卵", "大豆", "豚肉"]
+                },
+                {
+                    id: 9,
+                    name: "特盛油・油・油ラーメン",
+                    description: "時間制限1時間! 時間内に食べきることが出来れば食事無料＋牛脂食べ放題、時間内に食べきることが出来なければお食事代として100万円をお支払いください",
+                    price: 999999,
+                    category: "special",
+                    spicyLevel: 4,
+                    allergens: ["小麦", "卵", "大豆", "豚肉", "牛肉"]
+                }
+            ];
+
+            // ページ読み込み時の処理
+            document.addEventListener('DOMContentLoaded', function() {
+                // console.log('メニューページが読み込まれました');
+                displayFullMenu(fullMenuItems);
+            });
+
+            // フルメニュー表示関数
+            function displayFullMenu(items) {
+                const container = document.getElementById('menu-full-container');
+                if (!container) return;
+                
+                container.innerHTML = '';
+                
+                items.forEach(item => {
+                    const menuCard = createFullMenuCard(item);
+                    container.appendChild(menuCard);
+                });
+                
+                // console.log(`${items.length}個のメニューを表示しました`);
+            }
+            
+
+            // 詳細メニューカード作成
+            function createFullMenuCard(item) {
+                const card = document.createElement('div');
+                card.className = 'menu-card-detailed';
+                card.setAttribute('data-category', item.category);
+                
+                const spicyStars = '🌶️'.repeat(item.spicyLevel);
+                const priceDisplay = item.price === 999999 ? '挑戦料金' : `¥${item.price.toLocaleString()}`;
+                
+                card.innerHTML = `
+                    <div class="menu-content">
+                        <h3>${item.name}</h3>
+                        <div class="spicy-level">辛さ: ${spicyStars || '普通'}</div>
+                        <p>${item.description}</p>
+                        <div class="allergen-info-card">
+                            <strong>アレルギー:</strong> ${item.allergens.join(', ')}
+                        </div>
+                        <div class="price-detailed">${priceDisplay}</div>
+                    </div>
+                `;
+                
+                // ホバー効果
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.02)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1)';
+                });
+                
+                return card;
+            }
+
+            
+
+            // アニメーション効果
+            function animateMenuCards() {
+                const cards = document.querySelectorAll('.menu-card-detailed');
+                cards.forEach((card, index) => {
+                    card.style.opacity = '0';
+                    card.style.transform = 'translateY(20px)';
+                    
+                    setTimeout(() => {
+                        card.style.transition = 'all 0.5s ease';
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }, index * 100);
+                });
+            }
+        </script>
+    </body>
+</html>

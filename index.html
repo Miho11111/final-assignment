@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>油脂ラーメン -本格油ラーメン専門店-</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <div class="logo-mark">
+                    <img src="img/a12a70028674eb57f6a4a927cd654b11.png" alt="ラーメン屋のロゴ">
+                </div>
+                <div class="logo-text">油脂ラーメン</div>
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="#about">当店について</a></li>
+                    <li><a href="menu.html">メニュー</a></li>
+                    <li><a href="#shop">アクセス</a></li>
+                    <li><a href="contact.html">お問い合わせ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>味・香り・そして油</h1>
+            <p>こだわりの油をより多くの人へ</p>
+            <button class="scroll-button" onclick="scrollToNext()">↓</button>
+        </div>
+    </section>
+
+    <main>
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="heading-group">
+                    <h2>当店について</h2>
+                    <span>ABOUT US</span>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>創業1500年からの伝統。<br>
+                        伝説の味。「いくら食べても０カロリー」をもっとうとしています。<br>
+                        油の良さを最大限に生かしたラーメンが提供出来るように心がけてきました。<br>
+                        品質、味の濃さ、油との相性を創業時以降500年間探し求めてきました。<br>
+                        誰もが食べたことのない最高の新感覚ラーメンをご提供いたします。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section commitment-section" id="commitment">
+            <div class="container">
+                <div class="heading-group">
+                    <h2>商品へのこだわり</h2>
+                    <span>COMMITMENT</span>
+                </div>
+                <p>創業以来磨き続けてきたラーメン。<br>
+                普通のラーメン屋では絶対に味わうことのできない段違いのうまさとなっております。</p>
+            </div>
+        </section>
+
+        <section class="section menu-section" id="menu">
+            <div class="container">
+                <div class="heading-group">
+                    <h2>お品書き</h2>
+                    <span>MENU</span>
+                </div>
+                <p>油をふんだんに使用し、「ぎっとりそして胃が強くなる」とした仕上がりが特徴の
+                油脂ラーメン。栄養バランスなんて関係ない「みんなでデブ活」という創業者の思いから生まれた先祖代々の味です。</p>
+
+                <div id="menu-container" class="menu-preview">
+                    <!-- JavaScriptで動的生成 -->
+                </div>
+                
+                <a href="menu.html" class="button">お品書き一覧 ＞</a>
+            </div>
+        </section>
+
+        <section class="section shop-section" id="shop">
+            <div class="container">
+                <div class="heading-group">
+                    <h2>店舗情報</h2>
+                    <span>SHOP INFO</span>
+                </div>
+                <div class="shop-layout">
+                    <div class="shop-info">
+                        <dl>
+                            <dt>住所</dt>
+                            <dd>〒123-0001 東京都渋谷区渋谷1-2-3</dd>
+                            <dt>営業時間</dt>
+                            <dd>8:00-20:00</dd>
+                            <dt>定休日</dt>
+                            <dd>毎週水曜日</dd>
+                            <dt>電話番号</dt>
+                            <dd>03-1234-5678</dd>
+                        </dl>
+                    </div>
+                    <div class="map-placeholder">
+                        <p>地図表示エリア<br>JR渋谷駅から徒歩5分</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="heading-group">
+                    <h2>お問い合わせ</h2>
+                    <span>CONTACT</span>
+                </div>
+                <p>ご不明点等があれば、お気軽にお問い合わせください</p>
+                <div class="contact-layout">
+                    <div class="tel-info">
+                        <p class="label">電話でお問い合わせ</p>
+                        <a href="tel:0312345678" class="number">03-1234-5678</a>
+                        <p class="hour">受付時間: 8:00~20:00（水曜定休日）</p>
+                    </div>
+                    <div class="form-info">
+                        <p class="label">フォームでお問い合わせ</p>
+                        <a href="contact.html" class="button">お問い合わせフォームへ</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <div class="logo-mark">
+                    <img src="img/a12a70028674eb57f6a4a927cd654b11.png" alt="ラーメン屋のロゴ">
+                </div>
+                <div class="logo-text">油脂ラーメン</div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#about">当店について</a></li>
+                    <li><a href="menu.html">メニュー</a></li>
+                    <li><a href="#shop">アクセス</a></li>
+                    <li><a href="contact.html">お問い合わせ</a></li>
+                </ul>
+            </nav>
+            <p class="copyright">&copy; 2025 油脂ラーメン</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
